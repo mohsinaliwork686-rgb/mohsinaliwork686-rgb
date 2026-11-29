@@ -5,24 +5,31 @@ I'm a software engineer at SoftBuilds. There I built the subscription enforcemen
 healthcare order fulfilment systems on Azure and .NET. In my own time I build open-source tools for
 applications that use language models, and finish one project a week.
 
-**Projects**
+**Projects** (each README leads with its measured result, and says what broke)
 
-- [rotadesk](https://github.com/mohsinaliwork686-rgb/rotadesk): staff scheduling for small
-  businesses, one app for many of them, in ASP.NET Core and React
-  ([try it](https://rotadesk.onrender.com))
-- [hookline](https://github.com/mohsinaliwork686-rgb/hookline): delivers webhooks reliably, even when
-  the receiver is down: stored first, signed, retried by workers sharing PostgreSQL, with a dashboard
 - [grounded](https://github.com/mohsinaliwork686-rgb/grounded): document Q&A where every sentence
-  cites its passage and a local NLI model checks it, and it says so when the documents don't cover
-  the question
+  cites its passage and a local NLI model checks it. On 47 labelled questions, none of the 19 its
+  documents don't cover got an answer, and 2 of the 28 they do cover were refused
+- [redflag](https://github.com/mohsinaliwork686-rgb/redflag): spots the support tickets about to go
+  wrong from their whole history, and escalates them to Zendesk and Slack. Catches 23 of 27
+  high-effort tickets with 1 needless alert, at a line measured on 100 labelled tickets
+- [rotadesk](https://github.com/mohsinaliwork686-rgb/rotadesk): staff scheduling for small
+  businesses, one app for many of them, in ASP.NET Core and React. Of 10 simultaneous approvals of
+  one swap, exactly one wins ([try it](https://rotadesk.onrender.com))
+- [hookline](https://github.com/mohsinaliwork686-rgb/hookline): delivers webhooks reliably, even when
+  the receiver is down. I broke its worker 16 ways on purpose, and each break fails the test meant
+  for it
 - [llm-router](https://github.com/mohsinaliwork686-rgb/llm-router): one endpoint for many language
-  models, with a spending cap that holds under concurrent load
-- [semcache](https://github.com/mohsinaliwork686-rgb/semcache): caches model answers by meaning,
-  with a benchmark that shows where it starts giving wrong answers
+  models. Of 10 expensive requests at once against a $1 cap, 3 were answered and 7 refused before
+  reaching a model
+- [semcache](https://github.com/mohsinaliwork686-rgb/semcache): caches model answers by meaning.
+  "Orders over $35" and "under $35" score 0.995, so its benchmark shows where that goes wrong
 - [evalboard](https://github.com/mohsinaliwork686-rgb/evalboard): compares two eval runs case by
-  case and shows exactly what got worse ([try it](https://mohsinaliwork686-rgb.github.io/evalboard/))
+  case. On ragsweep's runs the pass rate stayed at 90.3% while 2 questions broke and 2 were fixed
+  ([try it](https://mohsinaliwork686-rgb.github.io/evalboard/))
 - [ragsweep](https://github.com/mohsinaliwork686-rgb/ragsweep): measures which retrieval settings
-  actually find the right passage
+  find the right passage. Keyword search trails embeddings mainly where the wording doesn't match
+  the document (MRR 0.53 against 0.84)
 - [helmdrift](https://github.com/mohsinaliwork686-rgb/helmdrift): shows what was changed by hand in
   a Kubernetes cluster, and which tool changed it
 - [promptlint](https://github.com/mohsinaliwork686-rgb/promptlint): a linter for LLM prompt
