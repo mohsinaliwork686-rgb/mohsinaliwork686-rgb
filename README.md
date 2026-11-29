@@ -11,8 +11,8 @@ applications that use language models, and finish one project a week.
   cites its passage and a local NLI model checks it. On 47 labelled questions, none of the 19 its
   documents don't cover got an answer, and 2 of the 28 they do cover were refused
 - [redflag](https://github.com/mohsinaliwork686-rgb/redflag): spots the support tickets about to go
-  wrong from their whole history, and escalates them to Zendesk and Slack. Catches 23 of 27
-  high-effort tickets with 1 needless alert, at a line measured on 100 labelled tickets
+  wrong from their whole history, and escalates them to Zendesk and Slack. With Claude Haiku it
+  caught all 27 high-effort tickets in each of 3 runs, at a line measured on 100 labelled tickets
 - [rotadesk](https://github.com/mohsinaliwork686-rgb/rotadesk): staff scheduling for small
   businesses, one app for many of them, in ASP.NET Core and React. Of 10 simultaneous approvals of
   one swap, exactly one wins ([try it](https://rotadesk.onrender.com))
