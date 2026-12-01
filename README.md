@@ -13,6 +13,11 @@ applications that use language models, and finish one project a week.
 - [redflag](https://github.com/mohsinaliwork686-rgb/redflag): spots the support tickets about to go
   wrong from their whole history, and escalates them to Zendesk and Slack. With Claude Haiku it
   caught all 27 high-effort tickets in each of 3 runs, at a line measured on 100 labelled tickets
+- [chatbridge](https://github.com/mohsinaliwork686-rgb/chatbridge): one assistant in a website widget, Slack,
+  Telegram and Discord, with sources under every answer. All 54 signature cases pass, and it hands off every question
+  the documents don't cover
+- [ci-timeline](https://github.com/mohsinaliwork686-rgb/ci-timeline): finds the jobs that decide how long a GitHub
+  Actions run takes. On 101 real runs, making the slowest job instant saved a median of just 9%
 - [rotadesk](https://github.com/mohsinaliwork686-rgb/rotadesk): staff scheduling for small
   businesses, one app for many of them, in ASP.NET Core and React. Of 10 simultaneous approvals of
   one swap, exactly one wins ([try it](https://rotadesk.onrender.com))
@@ -56,7 +61,11 @@ applications that use language models, and finish one project a week.
   as not equivalent to itself; shipped in v1.86.6
 - [Umbraco CMS](https://github.com/umbraco/Umbraco-CMS/pull/24662): made the Management API return a
   400 instead of a 500 for multilingual content created without any language variants, and
-  [stopped a new composition from giving the types built on it duplicate property aliases](https://github.com/umbraco/Umbraco-CMS/pull/24768)
+  [stopped a new composition from giving the types built on it duplicate property aliases](https://github.com/umbraco/Umbraco-CMS/pull/24768),
+  and [kept culture and property lookups case-insensitive after a distributed-cache round trip](https://github.com/umbraco/Umbraco-CMS/pull/24842)
+- [langgraph-redis](https://github.com/redis-developer/langgraph-redis/pull/241): fixed LangGraph store lookups
+  breaking on keys with quotes or edge whitespace, and
+  [one invalid key or namespace failing a whole batch partway through](https://github.com/redis-developer/langgraph-redis/pull/262)
 - [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator/pull/11106): fixed
   generated code that did not compile for a project with no queries yet, shipped in `client-preset`
   7.0.0, and [enums mapped to objects typed as `null`](https://github.com/dotansimha/graphql-code-generator/pull/11116)
@@ -71,6 +80,6 @@ applications that use language models, and finish one project a week.
 - [redis-py](https://github.com/redis/redis-py/pull/4466): documented the connection pool limit
   and `BlockingConnectionPool`
 
-**Now:** agent-trace, which records what an AI agent did, step by step, and ci-timeline, which shows which CI step is actually making builds slow.
+**Now:** agent-trace, which records what an AI agent did, step by step, and paperwork, which pulls typed fields out of messy documents and checks them.
 
 More about me and my work: [mohsinaliwork686-rgb.github.io](https://mohsinaliwork686-rgb.github.io)
