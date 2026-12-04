@@ -18,6 +18,15 @@ applications that use language models, and finish one project a week.
   the documents don't cover
 - [ci-timeline](https://github.com/mohsinaliwork686-rgb/ci-timeline): finds the jobs that decide how long a GitHub
   Actions run takes. On 101 real runs, making the slowest job instant saved a median of just 9%
+- [paperwork](https://github.com/mohsinaliwork686-rgb/paperwork): reads invoices, purchase orders and customer forms
+  into typed fields, and marks the ones a person should check. On 90 labelled files, Claude Haiku read all 2,253
+  fields right in each of 3 passes, and every pass flagged all 21 files that are wrong on purpose
+- [agent-trace](https://github.com/mohsinaliwork686-rgb/agent-trace): every model call, tool call, retry and token an
+  AI agent made, as OpenTelemetry spans with their cost. On a real Claude run its token counts matched the SDK's own
+  spans on 6 of 6 calls
+- [tablegate](https://github.com/mohsinaliwork686-rgb/tablegate): an MCP server in C# that lets AI assistants answer
+  questions from a PostgreSQL database without changing anything or reading what they shouldn't. None of 78 recorded
+  attack calls got through, and all 47 ordinary business questions ran
 - [rotadesk](https://github.com/mohsinaliwork686-rgb/rotadesk): staff scheduling for small
   businesses, one app for many of them, in ASP.NET Core and React. Of 10 simultaneous approvals of
   one swap, exactly one wins ([try it](https://rotadesk.onrender.com))
@@ -51,7 +60,8 @@ applications that use language models, and finish one project a week.
   [non-public Newtonsoft members](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4244),
   and marked [read-only](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4246) and
   [immutable](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4272) sets as unique,
-  and [stopped document filters' edits leaking into later requests](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4273);
+  [stopped document filters' edits leaking into later requests](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4273),
+  and [described `IAsyncEnumerable<T>` responses as arrays with Newtonsoft.Json](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4247);
   the first three shipped in v11.0.0
 - [System.IO.Abstractions](https://github.com/TestableIO/System.IO.Abstractions/pull/1591): fixed the
   mock file system naming the Unix root drive `/:\` and listing it twice, shipped in v23.0.1,
@@ -80,6 +90,6 @@ applications that use language models, and finish one project a week.
 - [redis-py](https://github.com/redis/redis-py/pull/4466): documented the connection pool limit
   and `BlockingConnectionPool`
 
-**Now:** agent-trace, which records what an AI agent did, step by step, and paperwork, which pulls typed fields out of messy documents and checks them.
+**Now:** more fixes to the open-source libraries I use, with several pull requests waiting for review.
 
 More about me and my work: [mohsinaliwork686-rgb.github.io](https://mohsinaliwork686-rgb.github.io)
