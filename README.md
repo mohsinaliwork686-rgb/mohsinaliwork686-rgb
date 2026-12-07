@@ -61,7 +61,8 @@ applications that use language models, and finish one project a week.
   and marked [read-only](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4246) and
   [immutable](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4272) sets as unique,
   [stopped document filters' edits leaking into later requests](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4273),
-  and [described `IAsyncEnumerable<T>` responses as arrays with Newtonsoft.Json](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4247);
+  [described `IAsyncEnumerable<T>` responses as arrays with Newtonsoft.Json](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4247),
+  and [prefixed the fields of a named `[FromForm]` parameter with its name, as MVC binds them](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4314);
   the first three shipped in v11.0.0
 - [System.IO.Abstractions](https://github.com/TestableIO/System.IO.Abstractions/pull/1591): fixed the
   mock file system naming the Unix root drive `/:\` and listing it twice, shipped in v23.0.1,
