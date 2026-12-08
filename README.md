@@ -54,7 +54,8 @@ applications that use language models, and finish one project a week.
 **Contributions**
 
 - [StackExchange.Redis](https://github.com/StackExchange/StackExchange.Redis/pull/3313): fixed
-  batched commands missing from the client's profiler; shipped in release 3.4.29
+  batched commands missing from the client's profiler, shipped in release 3.4.29, and
+  [lex range queries returning nothing for prefixes that look like numbers](https://github.com/seredis/StackExchange.Redis/pull/3334)
 - [Swashbuckle.AspNetCore](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4245): fixed
   two crashes in OpenAPI generation with inheritance, for generic subclasses and for
   [non-public Newtonsoft members](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4244),
@@ -67,7 +68,9 @@ applications that use language models, and finish one project a week.
 - [System.IO.Abstractions](https://github.com/TestableIO/System.IO.Abstractions/pull/1591): fixed the
   mock file system naming the Unix root drive `/:\` and listing it twice, shipped in v23.0.1,
   [recursive deletes removing locked files](https://github.com/TestableIO/System.IO.Abstractions/pull/1607),
-  and [whitespace-only names rejected on Linux and macOS](https://github.com/TestableIO/System.IO.Abstractions/pull/1608)
+  [whitespace-only names rejected on Linux and macOS](https://github.com/TestableIO/System.IO.Abstractions/pull/1608),
+  and [`*.xls` also matching `.xlsx` files on .NET Core](https://github.com/TestableIO/System.IO.Abstractions/pull/1611);
+  the last three shipped in v23.1.1
 - [TUnit](https://github.com/thomhurst/TUnit/pull/7799): fixed `IsEquivalentTo` reporting an object
   as not equivalent to itself; shipped in v1.86.6
 - [Umbraco CMS](https://github.com/umbraco/Umbraco-CMS/pull/24662): made the Management API return a
