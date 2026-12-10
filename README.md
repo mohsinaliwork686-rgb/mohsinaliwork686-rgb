@@ -80,6 +80,8 @@ applications that use language models, and finish one project a week.
 - [langgraph-redis](https://github.com/redis-developer/langgraph-redis/pull/241): fixed LangGraph store lookups
   breaking on keys with quotes or edge whitespace, and
   [one invalid key or namespace failing a whole batch partway through](https://github.com/redis-developer/langgraph-redis/pull/262)
+- [RedisVL](https://github.com/redis/redis-vl-python/pull/893): fixed `fetch()` on HASH indexes
+  crashing with `UnicodeDecodeError` on binary vector fields when the client uses `decode_responses=True`
 - [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator/pull/11106): fixed
   generated code that did not compile for a project with no queries yet, shipped in `client-preset`
   7.0.0, and [enums mapped to objects typed as `null`](https://github.com/dotansimha/graphql-code-generator/pull/11116)
