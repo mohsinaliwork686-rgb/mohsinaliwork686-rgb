@@ -27,6 +27,10 @@ applications that use language models, and finish one project a week.
 - [tablegate](https://github.com/mohsinaliwork686-rgb/tablegate): an MCP server in C# that lets AI assistants answer
   questions from a PostgreSQL database without changing anything or reading what they shouldn't. None of 78 recorded
   attack calls got through, and all 47 ordinary business questions ran
+- [sqlclinic](https://github.com/mohsinaliwork686-rgb/sqlclinic): finds why a .NET app's SQL Server queries are slow,
+  with an N+1 detector for EF Core, a Query Store reader and a report that found all five planted problems in a
+  million-row app and none of their fixes. Each fix makes the typical call 7.7 to 26 times faster, measured with
+  BenchmarkDotNet
 - [rotadesk](https://github.com/mohsinaliwork686-rgb/rotadesk): staff scheduling for small
   businesses, one app for many of them, in ASP.NET Core and React. Of 10 simultaneous approvals of
   one swap, exactly one wins ([try it](https://rotadesk.onrender.com))
@@ -91,13 +95,15 @@ applications that use language models, and finish one project a week.
   [utility types generated above the imports](https://github.com/dotansimha/graphql-code-generator/pull/11120),
   shipped in `typescript-operations` 7.0.2
 - [Authlib](https://github.com/authlib/authlib/pull/1009): fixed expired `client_credentials` tokens
-  not being renewed, and [renewed tokens losing `access_token_params`](https://github.com/authlib/authlib/pull/1026)
+  not being renewed, [renewed tokens losing `access_token_params`](https://github.com/authlib/authlib/pull/1026),
+  and [renewals sent with no URL when the token URL was only given to `fetch_token`](https://github.com/authlib/authlib/pull/1081)
 - [Tornado](https://github.com/tornadoweb/tornado/pull/3875): stopped adding `Vary: Accept-Encoding`
   to responses it never compresses, and fixed WSGI apps failing on
   [unusual `Host` headers](https://github.com/tornadoweb/tornado/pull/3865)
 - [redis-py](https://github.com/redis/redis-py/pull/4466): documented the connection pool limit
   and `BlockingConnectionPool`
 
-**Now:** more fixes to the open-source libraries I use, with several pull requests waiting for review.
+**Now:** an n8n add-on that scores each new lead with Claude and puts it in a CRM, and more fixes to the open-source
+libraries I use, with several pull requests waiting for review.
 
 More about me and my work: [mohsinaliwork686-rgb.github.io](https://mohsinaliwork686-rgb.github.io)
