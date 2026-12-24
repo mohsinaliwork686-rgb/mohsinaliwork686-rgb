@@ -27,6 +27,12 @@ applications that use language models, and finish one project a week.
 - [tablegate](https://github.com/mohsinaliwork686-rgb/tablegate): an MCP server in C# that lets AI assistants answer
   questions from a PostgreSQL database without changing anything or reading what they shouldn't. None of 78 recorded
   attack calls got through, and all 47 ordinary business questions ran
+- [callbook](https://github.com/mohsinaliwork686-rgb/callbook): an AI phone receptionist that books appointments,
+  takes messages and hands over to a person. 28 of 30 scripted calls ended right by voice and 30 of 30 in text, at about
+  2.4 cents a call; it's still slow to answer, and the README says so
+- [leadflow](https://github.com/mohsinaliwork686-rgb/leadflow): an n8n add-on that scores new enquiries with Claude
+  against the business's own rules and files each one in HubSpot once. It matched the label on 97 of 100
+  test leads, for about 2 cents in all
 - [sqlclinic](https://github.com/mohsinaliwork686-rgb/sqlclinic): finds why a .NET app's SQL Server queries are slow,
   with an N+1 detector for EF Core, a Query Store reader and a report that found all five planted problems in a
   million-row app and none of their fixes. Each fix makes the typical call 7.7 to 26 times faster, measured with
@@ -58,8 +64,9 @@ applications that use language models, and finish one project a week.
 **Contributions**
 
 - [StackExchange.Redis](https://github.com/StackExchange/StackExchange.Redis/pull/3313): fixed
-  batched commands missing from the client's profiler, shipped in release 3.4.29, and
-  [lex range queries returning nothing for prefixes that look like numbers](https://github.com/seredis/StackExchange.Redis/pull/3334)
+  batched commands missing from the client's profiler, shipped in release 3.4.29,
+  [lex range queries returning nothing for prefixes that look like numbers](https://github.com/seredis/StackExchange.Redis/pull/3334),
+  and [batched reads ignoring the replica preference](https://github.com/seredis/StackExchange.Redis/pull/3554) in the 4.0 previews
 - [Swashbuckle.AspNetCore](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4245): fixed
   two crashes in OpenAPI generation with inheritance, for generic subclasses and for
   [non-public Newtonsoft members](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4244),
@@ -77,6 +84,10 @@ applications that use language models, and finish one project a week.
   the last three shipped in v23.1.1
 - [TUnit](https://github.com/thomhurst/TUnit/pull/7799): fixed `IsEquivalentTo` reporting an object
   as not equivalent to itself; shipped in v1.86.6
+- [NPOI](https://github.com/nissl-lab/npoi/pull/2016): fixed whole-column references such as `A:B` stopping at the old
+  `.xls` row limit in `.xlsx` files, and losing their `$` markers
+- [NUnit.Analyzers](https://github.com/nunit/nunit.analyzers/pull/1052): fixed a false warning on correct tests that end
+  in a custom extension method, open since 2024
 - [Umbraco CMS](https://github.com/umbraco/Umbraco-CMS/pull/24662): made the Management API return a
   400 instead of a 500 for multilingual content created without any language variants, and
   [stopped a new composition from giving the types built on it duplicate property aliases](https://github.com/umbraco/Umbraco-CMS/pull/24768),
@@ -103,7 +114,7 @@ applications that use language models, and finish one project a week.
 - [redis-py](https://github.com/redis/redis-py/pull/4466): documented the connection pool limit
   and `BlockingConnectionPool`
 
-**Now:** an n8n add-on that scores each new lead with Claude and puts it in a CRM, and more fixes to the open-source
+**Now:** an order backend on Azure that neither loses an order nor handles one twice, and more fixes to the open-source
 libraries I use, with several pull requests waiting for review.
 
 More about me and my work: [mohsinaliwork686-rgb.github.io](https://mohsinaliwork686-rgb.github.io)
